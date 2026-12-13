@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Practice project preview"><rect width="800" height="500" fill="#e8e3d9"/><g opacity="0.35" stroke="#2b2a27" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M0 400h800M100 0v500M200 0v500M300 0v500M400 0v500M500 0v500M600 0v500M700 0v500"/></g>
+  <g>
+    <rect x="90" y="250" width="260" height="170" rx="12" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="90" y="250" width="260" height="48" rx="12" fill="#2b2a27"/>
+    <rect x="90" y="284" width="260" height="14" fill="#2b2a27"/>
+    <text x="116" y="282" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" fill="#cdbfa6" text-anchor="start" letter-spacing="1">INDEX</text>
+    <rect x="116" y="318" width="80" height="9" rx="4" fill="#e8e3d9"/>
+    <rect x="214" y="318" width="100" height="9" rx="4" fill="#e8e3d9"/>
+    <rect x="116" y="348" width="140" height="9" rx="4" fill="#e8e3d9"/>
+    <rect x="116" y="378" width="60" height="9" rx="4" fill="#cdbfa6" opacity="0.8"/>
+    <rect x="214" y="378" width="80" height="9" rx="4" fill="#e8e3d9"/>
+  </g>
+  <g>
+    <path d="M450 260h190l34 38v112H450z" fill="#8a7a5e" opacity="0.95"/>
+    <path d="M450 260h60l20 26H450z" fill="#cdbfa6"/>
+    <rect x="470" y="300" width="120" height="12" rx="4" fill="#faf8f3" opacity="0.8"/>
+    <rect x="470" y="322" width="160" height="8" rx="4" fill="#faf8f3" opacity="0.55"/>
+    <rect x="470" y="340" width="140" height="8" rx="4" fill="#faf8f3" opacity="0.55"/>
+    <rect x="470" y="366" width="90" height="10" rx="5" fill="#2b2a27" opacity="0.25"/>
+  </g>
+  <g transform="translate(560 210)">
+    <rect x="0" y="0" width="150" height="190" rx="10" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="0" y="0" width="150" height="38" rx="10" fill="#e8e3d9"/>
+    <rect x="0" y="28" width="150" height="10" fill="#e8e3d9"/>
+    <text x="16" y="25" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700" fill="#2b2a27" text-anchor="start" letter-spacing="0.5">GUIDE</text>
+    <rect x="16" y="62" width="118" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="16" y="82" width="96" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="16" y="102" width="108" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="16" y="132" width="118" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="16" y="152" width="84" height="8" rx="4" fill="#e8e3d9"/>
+  </g>
+  <text x="90" y="470" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="600" fill="#6e6a62" text-anchor="start" letter-spacing="0">Folder structure · naming convention · index</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Practice project preview"><rect width="800" height="500" fill="#e8e3d9"/><g opacity="0.35" stroke="#2b2a27" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M0 400h800M100 0v500M200 0v500M300 0v500M400 0v500M500 0v500M600 0v500M700 0v500"/></g>
+  <g transform="translate(95 90) rotate(-8)">
+    <rect x="0" y="0" width="250" height="320" rx="14" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="0" y="0" width="250" height="58" rx="14" fill="#8a7a5e"/>
+    <rect x="0" y="42" width="250" height="16" fill="#8a7a5e"/>
+    <text x="24" y="38" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700" fill="#faf8f3" text-anchor="start" letter-spacing="1">WELCOME</text>
+    <rect x="24" y="88" width="180" height="9" rx="4" fill="#e8e3d9"/>
+    <rect x="24" y="108" width="200" height="7" rx="3" fill="#e8e3d9"/>
+    <rect x="24" y="124" width="160" height="7" rx="3" fill="#e8e3d9"/>
+    <rect x="24" y="158" width="100" height="26" rx="8" fill="#e8e3d9"/>
+    <rect x="24" y="214" width="200" height="1" fill="#e8e3d9"/>
+    <rect x="24" y="232" width="120" height="8" rx="4" fill="#e8e3d9"/>
+  </g>
+  <g transform="translate(420 80) rotate(5)">
+    <rect x="0" y="0" width="250" height="320" rx="14" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="0" y="0" width="250" height="58" rx="14" fill="#2b2a27"/>
+    <rect x="0" y="42" width="250" height="16" fill="#2b2a27"/>
+    <text x="24" y="38" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700" fill="#cdbfa6" text-anchor="start" letter-spacing="1">INTAKE</text>
+    <rect x="24" y="88" width="200" height="26" rx="6" fill="#e8e3d9"/>
+    <rect x="24" y="126" width="200" height="26" rx="6" fill="#e8e3d9"/>
+    <rect x="24" y="164" width="200" height="26" rx="6" fill="#e8e3d9"/>
+    <rect x="24" y="202" width="200" height="26" rx="6" fill="#e8e3d9"/>
+    <rect x="24" y="240" width="80" height="26" rx="8" fill="#8a7a5e"/>
+  </g>
+  <g transform="translate(250 270) rotate(3)">
+    <rect x="0" y="0" width="250" height="190" rx="14" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="0" y="0" width="250" height="44" rx="14" fill="#e8e3d9"/>
+    <rect x="0" y="30" width="250" height="14" fill="#e8e3d9"/>
+    <text x="22" y="30" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" fill="#2b2a27" text-anchor="start" letter-spacing="0.5">CHECKLIST</text>
+    <circle cx="24" cy="90" r="9" fill="none" stroke="#8a7a5e" stroke-width="2"/>
+    <text x="46" y="94" font-size="12" fill="#6e6a62">Signed intake form</text>
+    <circle cx="24" cy="116" r="9" fill="none" stroke="#8a7a5e" stroke-width="2"/>
+    <text x="46" y="120" font-size="12" fill="#6e6a62">Access details</text>
+    <circle cx="24" cy="142" r="9" fill="none" stroke="#e8e3d9" stroke-width="2"/>
+    <text x="46" y="146" font-size="12" fill="#6e6a62">First meeting notes</text>
+    <rect x="22" y="162" width="120" height="1" fill="#e8e3d9"/>
+  </g>
+  <text x="95" y="510" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="600" fill="#6e6a62" text-anchor="start" letter-spacing="0">Welcome letter · intake form · checklist</text>
+</svg>

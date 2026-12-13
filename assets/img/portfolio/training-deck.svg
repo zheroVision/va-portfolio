@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Practice project preview"><rect width="800" height="500" fill="#e8e3d9"/><g opacity="0.35" stroke="#2b2a27" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M0 400h800M100 0v500M200 0v500M300 0v500M400 0v500M500 0v500M600 0v500M700 0v500"/></g>
+  <g transform="translate(90 120) rotate(-4)">
+    <rect x="0" y="0" width="260" height="170" rx="12" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="0" y="0" width="260" height="12" rx="6" fill="#e8e3d9"/>
+    <text x="22" y="44" font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="700" fill="#6e6a62" text-anchor="start" letter-spacing="1">01 / BASICS</text>
+    <rect x="22" y="58" width="180" height="14" rx="4" fill="#2b2a27"/>
+    <rect x="22" y="86" width="200" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="22" y="104" width="160" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="22" y="132" width="80" height="22" rx="11" fill="#cdbfa6" opacity="0.8"/>
+  </g>
+  <g transform="translate(360 90) rotate(2)">
+    <rect x="0" y="0" width="260" height="170" rx="12" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="0" y="0" width="260" height="12" rx="6" fill="#8a7a5e"/>
+    <text x="22" y="44" font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="700" fill="#6e6a62" text-anchor="start" letter-spacing="1">02 / FORMULAS</text>
+    <rect x="22" y="58" width="200" height="26" rx="6" fill="#f1ece2"/>
+    <text x="34" y="77" font-family="Manrope, Arial, sans-serif" font-size="11" font-weight="600" fill="#2b2a27" text-anchor="start" letter-spacing="0">=SUM(B2:B10)</text>
+    <rect x="22" y="104" width="180" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="22" y="122" width="140" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="22" y="140" width="100" height="8" rx="4" fill="#e8e3d9"/>
+  </g>
+  <g transform="translate(150 285) rotate(-2)">
+    <rect x="0" y="0" width="300" height="180" rx="12" fill="#2b2a27"/>
+    <text x="24" y="48" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700" fill="#cdbfa6" text-anchor="start" letter-spacing="1">03 / PRACTICE</text>
+    <rect x="24" y="64" width="220" height="14" rx="4" fill="#faf8f3"/>
+    <rect x="24" y="90" width="180" height="8" rx="4" fill="#b8ae9d"/>
+    <rect x="24" y="112" width="120" height="8" rx="4" fill="#b8ae9d"/>
+    <circle cx="212" cy="118" r="26" fill="none" stroke="#8a7a5e" stroke-width="3"/>
+    <polyline points="204 118 210 124 221 112" fill="none" stroke="#8a7a5e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="90" y="510" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="600" fill="#6e6a62" text-anchor="start" letter-spacing="0">12 slides · one idea per slide · plain language</text>
+</svg>

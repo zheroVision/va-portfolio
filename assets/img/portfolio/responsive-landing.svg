@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Practice project preview"><rect width="800" height="500" fill="#e8e3d9"/><g opacity="0.35" stroke="#2b2a27" stroke-width="1"><path d="M0 100h800M0 200h800M0 300h800M0 400h800M100 0v500M200 0v500M300 0v500M400 0v500M500 0v500M600 0v500M700 0v500"/></g>
+  <rect x="70" y="90" width="430" height="300" rx="14" fill="#faf8f3" stroke="#e8e3d9"/>
+  <rect x="70" y="90" width="430" height="38" rx="14" fill="#2b2a27"/>
+  <rect x="70" y="110" width="430" height="18" fill="#2b2a27"/>
+  <circle cx="92" cy="109" r="4" fill="#8a7a5e"/><circle cx="108" cy="109" r="4" fill="#b9a98c"/><circle cx="124" cy="109" r="4" fill="#8a7a5e"/>
+  <text x="300" y="115" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="500" fill="#b8ae9d" text-anchor="middle" letter-spacing="0">practice-page / home</text>
+  <rect x="96" y="150" width="120" height="10" rx="5" fill="#e8e3d9"/>
+  <rect x="96" y="170" width="210" height="24" rx="6" fill="#2b2a27"/>
+  <rect x="96" y="206" width="180" height="8" rx="4" fill="#e8e3d9"/>
+  <rect x="96" y="222" width="150" height="8" rx="4" fill="#e8e3d9"/>
+  <rect x="96" y="252" width="90" height="26" rx="13" fill="#8a7a5e"/>
+  <rect x="330" y="150" width="140" height="180" rx="10" fill="#f1ece2"/>
+  <rect x="346" y="168" width="108" height="12" rx="4" fill="#e8e3d9"/>
+  <rect x="346" y="192" width="88" height="8" rx="4" fill="#e8e3d9"/>
+  <rect x="346" y="212" width="104" height="8" rx="4" fill="#e8e3d9"/>
+  <rect x="346" y="250" width="70" height="22" rx="11" fill="#cdbfa6" opacity="0.8"/>
+
+  <g transform="translate(548 120)">
+    <rect x="0" y="0" width="170" height="310" rx="20" fill="#faf8f3" stroke="#e8e3d9"/>
+    <rect x="14" y="14" width="142" height="24" rx="8" fill="#e8e3d9"/>
+    <rect x="14" y="52" width="142" height="46" rx="8" fill="#2b2a27"/>
+    <rect x="14" y="110" width="142" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="14" y="128" width="118" height="8" rx="4" fill="#e8e3d9"/>
+    <rect x="14" y="176" width="66" height="44" rx="8" fill="#8a7a5e" opacity="0.25"/>
+    <rect x="90" y="176" width="66" height="44" rx="8" fill="#cdbfa6" opacity="0.7"/>
+    <rect x="14" y="236" width="142" height="1" fill="#e8e3d9"/>
+    <rect x="14" y="252" width="70" height="8" rx="4" fill="#e8e3d9"/>
+  </g>
+  <text x="70" y="440" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="600" fill="#6e6a62" text-anchor="start" letter-spacing="0">Grid + Flexbox · 320px to 1440px</text>
+</svg>
