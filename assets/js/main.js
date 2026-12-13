@@ -418,7 +418,7 @@
             form.reset();
             if (status) {
               status.className = "form-status form-status--success show";
-              status.textContent = "Thank you — your message has been sent. I’ll reply as soon as I can.";
+              status.textContent = "Thank you — your message has been received and saved. I’ll reply as soon as I can.";
             }
           })
           .catch(function () {
