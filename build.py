@@ -163,7 +163,7 @@ def page(title, description, active, content, extra_head=""):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css?v=palette3">
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=2" defer></script>
   <script type="application/ld+json">{json_ld}</script>
   {extra_head}
 </head>
@@ -1461,7 +1461,7 @@ def contact():
   <div class="container contact-layout">
     <div class="form-card">
       <h2>Send a message</h2>
-      <p>Fields marked <span class="req">*</span> are required. This form opens your email app with your details pre-filled.</p>
+      <p>Fields marked <span class="req">*</span> are required. Submitting this form will add your message to a private Google Sheet so I can reply.</p>
       <form id="contact-form" novalidate>
         <div class="form-grid">
           <div class="field">
@@ -1507,7 +1507,7 @@ def contact():
           </div>
           <div class="checkbox-field">
             <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error">
-            <label for="consent">I'm happy for Ronel to reply to this enquiry using the details I've provided. <span class="req">*</span></label>
+            <label for="consent">I'm happy for Ronel to store these details in a private Google Sheet and reply to this enquiry. <span class="req">*</span></label>
           </div>
           <span class="field-error" id="consent-error" data-error-for="consent" style="grid-column: 1 / -1"></span>
         </div>
@@ -1516,7 +1516,7 @@ def contact():
           <a class="btn btn--ghost btn--sm" href="mailto:{EMAIL}">Email directly</a>
         </div>
         <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-        <p class="form-note">This is a static site form: it prepares an email to {EMAIL}. For reliable delivery, use the email link or the “Email directly” button. No message is stored on this site.</p>
+        <p class="form-note">This form sends your details to a private Google Sheet so I can reply and track your enquiry. If the form fails, email {EMAIL} directly.</p>
       </form>
     </div>
 

@@ -299,7 +299,7 @@
   var form = document.getElementById("contact-form");
   if (form) {
     var status = document.getElementById("form-status");
-    var endpoint = ""; // Add a form service URL here (e.g. Formspree) for server-side submission.
+    var endpoint = "https://script.google.com/macros/s/AKfycbzQXtUUsfOULdkRoy48fmZdU4t_KhAh0d1xmx_K3ACFCsPL7MXCoa69TxtasSh-Bq9p/exec"; // Google Apps Script web app /exec URL
     var fields = {
       name: form.querySelector("#name"),
       email: form.querySelector("#email"),
@@ -389,13 +389,32 @@
         "Sent from the portfolio contact form.";
 
       if (endpoint) {
+        var submitButton = form.querySelector('button[type="submit"]');
+        if (submitButton) submitButton.disabled = true;
+
         fetch(endpoint, {
           method: "POST",
-          headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify({ name: name, email: email, company: company, timezone: timezone, service: service, message: message })
+          headers: { "Content-Type": "text/plain;charset=utf-8", "Accept": "application/json" },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            company: company,
+            timezone: timezone,
+            service: service,
+            message: message,
+            consent: fields.consent.checked,
+            page: window.location.href
+          })
         })
           .then(function (res) {
-            if (!res.ok) throw new Error("Submit failed");
+            return res.text().then(function (text) {
+              var data = null;
+              try { data = JSON.parse(text); } catch (err) { data = null; }
+              if (!res.ok) throw new Error("HTTP " + res.status);
+              if (!data || data.ok !== true) throw new Error(data && data.error || "Unexpected response");
+            });
+          })
+          .then(function () {
             form.reset();
             if (status) {
               status.className = "form-status form-status--success show";
@@ -407,6 +426,9 @@
               status.className = "form-status form-status--error show";
               status.textContent = "Something went wrong. Please email ronel.flamengco.va@gmail.com directly.";
             }
+          })
+          .finally(function () {
+            if (submitButton) submitButton.disabled = false;
           });
       } else {
         window.location.href = "mailto:ronel.flamengco.va@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
